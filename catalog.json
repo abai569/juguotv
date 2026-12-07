@@ -1,40 +1,40 @@
-{
-  "schema": 1,
-  "updated": "2026-12-07",
-  "apps": [
-    {
-      "key": "juguo",
-      "name": "juguotv-3.4.2.apk",
-      "packageName": "com.juguo.tv",
-      "versionName": "3.4.2",
-      "versionCode": 34211,
-      "minSdk": 19,
-      "size": 3886808,
-      "sha256": "3fab001fadc14f5ccd9e3b3696d2e6b8d79d21e2a4b5702e9209dd5ae885fc38",
-      "urls": [
-        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk"
-      ],
-      "notes": "本次升级内容：\n· 海报圆角统一到视图层，图片和浅灰占位底一起裁圆角（电视 10dp / 手机 6dp），修复部分页面方角\n· 详情页和观看历史的横版封面改为铺满裁切，不再上下留黑边\n· 手机观看历史改成一排三个竖版卡片，批量删除、全选和长按菜单保留\n· 搜索页去掉「遥控器搜索」标题，新增「先选择下面的站源再搜索」提示，页面文字统一纯白\n· 顶栏导航字号调大，所有弹窗标题统一纯白"
-    },
-    {
-      "key": "juguo-pro",
-      "name": "juguotvpro-3.4.2.apk",
-      "packageName": "com.juguo.tvpro",
-      "versionName": "3.4.2",
-      "versionCode": 34211,
-      "minSdk": 21,
-      "size": 7340610,
-      "sha256": "8593865dc264c8bf3dfad56b4470813ad27bcc483b833b1314122741a3dd4bb2",
-      "urls": [
-        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotvpro-3.4.2.apk",
-        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotvpro-3.4.2.apk",
-        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotvpro-3.4.2.apk",
-        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotvpro-3.4.2.apk"
-      ],
-      "notes": "本次升级内容：\n· 站点授权键盘重做：四行 1 2 3 / 4 5 6 / 7 8 9 / 0 删除 确定，8 位输满自动提交，支持遥控器数字键、退格与方向循环\n· 授权项接入遥控器焦点链；清除授权回到授权框；授权成功自动关窗并切到站点 tab\n· 授权码兑换上报设备形态/型号/品牌/系统版本，发码工具历史页可查看设备类型\n· 站点一级导航把韩圈提到最前，其他站点相对顺序不变\n· 搜索页去掉「遥控器搜索」标题并加站源提示，页面文字统一纯白\n· 海报圆角统一到视图层（含浅灰占位底），电视 10dp / 手机 6dp\n· 修复笔盒详情页与观看历史里 16:9 横图上下留黑边\n· 手机观看历史改成一排三个竖版卡片，批量删除、全选和长按菜单保留\n· 顶栏导航字号调大，所有弹窗标题统一纯白"
-    }
-  ]
-}
+{
+  "schema": 1,
+  "updated": "2026-12-07",
+  "apps": [
+    {
+      "key": "juguo",
+      "name": "juguotv-3.4.2.apk",
+      "packageName": "com.juguo.tv",
+      "versionName": "3.4.2",
+      "versionCode": 34212,
+      "minSdk": 19,
+      "size": 3888142,
+      "sha256": "d74309eccc99879cb2b325659b506605a8af59dc861dfaf2533376b952d4f5e6",
+      "urls": [
+        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotv-3.4.2.apk"
+      ],
+      "notes": "本次升级内容：\n· 电视首页加载更快：首屏补量从 18 部降到 12 部、最多 2 轮，首包先出图，后台补齐\n· 电视首页增加启动缓存，先显示上次内容再静默刷新；发现页独立短超时，卡住快速失败\n· 电视观看历史删除不再弹确认框，选择后直接删除\n· 修复手机端在线更新下载完成后拉安装器闪退"
+    },
+    {
+      "key": "juguo-pro",
+      "name": "juguotvpro-3.4.2.apk",
+      "packageName": "com.juguo.tvpro",
+      "versionName": "3.4.2",
+      "versionCode": 34212,
+      "minSdk": 21,
+      "size": 7341489,
+      "sha256": "214ef64eb92de83d4b3d27e2fd05bf9e1d856b24e46cc974c52912dc65867322",
+      "urls": [
+        "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotvpro-3.4.2.apk",
+        "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotvpro-3.4.2.apk",
+        "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotvpro-3.4.2.apk",
+        "https://github.com/abai569/juguotv/releases/download/kotlin-v3.4.2/juguotvpro-3.4.2.apk"
+      ],
+      "notes": "本次升级内容：\n· 电视首页加载更快：首屏补量从 18 部降到 12 部、最多 2 轮，首包先出图，后台补齐\n· 电视首页增加启动缓存，先显示上次内容再静默刷新；发现页独立短超时，卡住快速失败\n· 电视观看历史删除不再弹确认框，选择后直接删除\n· 修复手机端在线更新下载完成后拉安装器闪退\n· 站点授权/搜索页等 34211 已有功能全部保留"
+    }
+  ]
+}
