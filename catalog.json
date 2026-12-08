@@ -4,37 +4,37 @@
  "apps": [
   {
    "key": "juguo",
-   "name": "juguotv-3.5.0.1.apk",
+   "name": "juguotv-3.5.0.2.apk",
    "packageName": "com.juguo.tv",
-   "versionName": "3.5.0.1",
-   "versionCode": 35020,
+   "versionName": "3.5.0.2",
+   "versionCode": 35021,
    "minSdk": 19,
-   "size": 3991349,
-   "sha256": "a4113d01cf9709bb4b7476ac6d8f1605388ce9e7d283acea947e2dc8f95e692e",
+   "size": 3991240,
+   "sha256": "7b38ad0ac0f59d33c6ab9ee3d7714c36e311403dabe2f789a92afc65b3f3ece0",
    "urls": [
-    "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.5.0.1/juguotv-3.5.0.1.apk",
-    "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.1/juguotv-3.5.0.1.apk",
-    "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.1/juguotv-3.5.0.1.apk",
-    "https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.1/juguotv-3.5.0.1.apk"
+    "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotv-3.5.0.2.apk",
+    "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotv-3.5.0.2.apk",
+    "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotv-3.5.0.2.apk",
+    "https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotv-3.5.0.2.apk"
    ],
-   "notes": "本次升级内容：\n· 设备互联：手机与电视通过 mDNS 自动发现、配对连接，手机可遥控电视播放/选集/进度/清晰度\n· 手机解密转码：一个开关把电视硬解会绿屏的 VVC 源转成 H264；HEVC 源电视直解保留 1080P 高清\n· 局域网自动同步观看历史与搜索记录\n· 电视端全部弹窗改为自绘，Android 5 与 11 统一一套样式\n· 修切集连点并发、预取地址过期、互联流缓冲双圈、遥控器未进播放页崩溃"
+   "notes": "本次升级内容：\n· 设备互联双版本隔离：标准版电视只配标准版手机、Pro 电视只配 Pro 手机，避免观看历史与站点数据串台\n· 修复设备互联弹窗顶部留白\n· 含 3.5.0.1 全部内容（设备互联/手机解密转码/局域网同步/自绘弹窗）"
   },
   {
    "key": "juguo-pro",
-   "name": "juguotvpro-3.5.0.1.apk",
+   "name": "juguotvpro-3.5.0.2.apk",
    "packageName": "com.juguo.tvpro",
-   "versionName": "3.5.0.1",
-   "versionCode": 35020,
+   "versionName": "3.5.0.2",
+   "versionCode": 35021,
    "minSdk": 21,
-   "size": 7415688,
-   "sha256": "c7abde3b39bfcf4ccacb8ce8adf54a008541e5dbecaa6df757adc1abfa1aa273",
+   "size": 7415421,
+   "sha256": "33c47a00f61acb07428d6ef76938d103112d405c11db371c9c4ea78045f62d3b",
    "urls": [
-    "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.5.0.1/juguotvpro-3.5.0.1.apk",
-    "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.1/juguotvpro-3.5.0.1.apk",
-    "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.1/juguotvpro-3.5.0.1.apk",
-    "https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.1/juguotvpro-3.5.0.1.apk"
+    "https://gitee.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotvpro-3.5.0.2.apk",
+    "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotvpro-3.5.0.2.apk",
+    "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotvpro-3.5.0.2.apk",
+    "https://github.com/abai569/juguotv/releases/download/kotlin-v3.5.0.2/juguotvpro-3.5.0.2.apk"
    ],
-   "notes": "本次升级内容：\n· 设备互联：手机与电视通过 mDNS 自动发现、配对连接，手机可遥控电视播放/选集/进度/清晰度\n· 手机解密转码：一个开关把电视硬解会绿屏的 VVC 源转成 H264；HEVC 源电视直解保留 1080P 高清\n· 局域网自动同步观看历史与搜索记录\n· 电视端全部弹窗改为自绘，Android 5 与 11 统一一套样式\n· 修切集连点并发、预取地址过期、互联流缓冲双圈、遥控器未进播放页崩溃"
+   "notes": "本次升级内容：\n· 设备互联双版本隔离：标准版电视只配标准版手机、Pro 电视只配 Pro 手机，避免观看历史与站点数据串台\n· 修复设备互联弹窗顶部留白\n· 含 3.5.0.1 全部内容（设备互联/手机解密转码/局域网同步/自绘弹窗）"
   }
  ]
 }
