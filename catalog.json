@@ -4,35 +4,35 @@
  "apps": [
   {
     "key": "juguo",
-    "name": "juguotv-3.6.1.apk",
+    "name": "juguotv-3.6.1.1.apk",
     "packageName": "com.juguo.tv",
-    "versionName": "3.6.1",
-    "versionCode": 36127,
+    "versionName": "3.6.1.1",
+    "versionCode": 36128,
     "minSdk": 19,
-    "size": 4055847,
-    "sha256": "9645aa83a5b03f0fd3977c7d033ba139325aa0467f6d6034a1bbd42bcd967a2c",
+    "size": 4056088,
+    "sha256": "869e07c1dc9a5815c9accc6d85509b1dfd7fc41e94f75f10f8235fda5354030b",
     "urls": [
-      "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1/juguotv-3.6.1.apk",
-      "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1/juguotv-3.6.1.apk",
-      "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1/juguotv-3.6.1.apk"
+      "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1.1/juguotv-3.6.1.1.apk",
+      "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1.1/juguotv-3.6.1.1.apk",
+      "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1.1/juguotv-3.6.1.1.apk"
     ],
-    "notes": "· 播放器状态行倍率后显示实际编码 avc1，底部「编码」按钮恢复显示硬解/软解· 手机转码开关的「开」字只要开启就始终绿色，不随控制栏显隐变化· 播放时隐藏进度时间，暂停/缓冲/结束或呼出控制栏时显示；右上角时钟跟随控制栏 2.6 秒后一起收起，暂停时控制栏不再自动消失· 手机高清流开播卡顿修复：HLS 分片目标对齐 2 秒关键帧、播放列表按实际分片声明时长，电视约每 2 秒刷新列表，首片后能及时发现后续分片，不再卡一下· 手机高清流总时长固定为源片时长，不再随转码分片增长；首片就绪即起播，等待压缩到 2～3 秒· 切集后按实际选中档位和解码方式刷新清晰度/编码按钮· 首页推荐加载提速：首屏只补齐一排即先渲染，后续靠下滑分页加载"
+    "notes": "本次升级内容：\n· 更新弹窗常驻显示项目地址 https://github.com/abai569/juguotv，无论有无新版本、检查中或检查失败都显示在升级内容上方\n· 播放器状态行倍率后显示实际编码 avc1，底部「编码」按钮恢复显示硬解/软解· 手机转码开关的「开」字只要开启就始终绿色，不随控制栏显隐变化· 播放时隐藏进度时间，暂停/缓冲/结束或呼出控制栏时显示；右上角时钟跟随控制栏 2.6 秒后一起收起，暂停时控制栏不再自动消失· 手机高清流开播卡顿修复：HLS 分片目标对齐 2 秒关键帧、播放列表按实际分片声明时长，电视约每 2 秒刷新列表，首片后能及时发现后续分片，不再卡一下· 手机高清流总时长固定为源片时长，不再随转码分片增长；首片就绪即起播，等待压缩到 2～3 秒· 切集后按实际选中档位和解码方式刷新清晰度/编码按钮· 首页推荐加载提速：首屏只补齐一排即先渲染，后续靠下滑分页加载"
   },
   {
     "key": "juguo-pro",
-    "name": "juguotvpro-3.6.1.apk",
+    "name": "juguotvpro-3.6.1.1.apk",
     "packageName": "com.juguo.tvpro",
-    "versionName": "3.6.1",
-    "versionCode": 36127,
+    "versionName": "3.6.1.1",
+    "versionCode": 36128,
     "minSdk": 21,
-    "size": 7480959,
-    "sha256": "2f5c1eeeb8efb2336db8548708f2de1e42623db3621db7228f4dbe7eb085f948",
+    "size": 7481170,
+    "sha256": "15aa4f3ada5babdf3ab1f3c763fc993c3010452f06fbff6a64920184eee63294",
     "urls": [
-      "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1/juguotvpro-3.6.1.apk",
-      "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1/juguotvpro-3.6.1.apk",
-      "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1/juguotvpro-3.6.1.apk"
+      "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1.1/juguotvpro-3.6.1.1.apk",
+      "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1.1/juguotvpro-3.6.1.1.apk",
+      "https://github.com/abai569/juguotv/releases/download/kotlin-v3.6.1.1/juguotvpro-3.6.1.1.apk"
     ],
-    "notes": "· 包含标准版全部更新（avc1 编码显示、开字常绿、时间/时钟显隐、HLS 开播卡顿修复、固定总时长、状态同步、首页推荐提速）· 手机转码开关语义：有播放进度或播放中途开启时本集播完、下集才切高清，播放中关闭也下集才切回本地· 高清源输出码率最低 8Mbps，1080p 不再发糊；保留源尺寸含 1080×1924 非标竖屏· 绿屏降档严格基于实际档位、编码尺寸与本机解码器判断，TCL Amlogic 才降档、其它电视不误降· 手机只预热下集源数据最多 2MiB、不提前生成 HLS，转码单线程串行· 详情页完结剧显示「已更完」、当前集只橙色框、焦点顺序与「加载更早的集」修正· Toast 统一为「高清画质预加载中... 下集开始生效」「正在准备高清画质... 马上开始播放」"
+    "notes": "本次升级内容：\n· 更新弹窗常驻显示项目地址 https://github.com/abai569/juguotv（手机端整行可点击打开仓库），无论有无新版本都显示在升级内容上方· 包含标准版全部更新（avc1 编码显示、开字常绿、时间/时钟显隐、HLS 开播卡顿修复、固定总时长、状态同步、首页推荐提速）· 手机转码开关语义：有播放进度或播放中途开启时本集播完、下集才切高清，播放中关闭也下集才切回本地· 高清源输出码率最低 8Mbps，1080p 不再发糊；保留源尺寸含 1080×1924 非标竖屏· 绿屏降档严格基于实际档位、编码尺寸与本机解码器判断，TCL Amlogic 才降档、其它电视不误降· 手机只预热下集源数据最多 2MiB、不提前生成 HLS，转码单线程串行· 详情页完结剧显示「已更完」、当前集只橙色框、焦点顺序与「加载更早的集」修正· Toast 统一为「高清画质预加载中... 下集开始生效」「正在准备高清画质... 马上开始播放」"
   }
  ]
 }
