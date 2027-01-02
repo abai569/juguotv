@@ -7,10 +7,10 @@
       "name": "juguotv-3.9.0.apk",
       "packageName": "com.juguo.tv",
       "versionName": "3.9.0",
-      "versionCode": 39001,
+      "versionCode": 39003,
       "minSdk": 19,
-      "size": 14674676,
-      "sha256": "5dc38dbb0e57b9fb05a456927f4a02feeb1a1b1cfc0c6b7beb76acbca1b975b1",
+      "size": 14673931,
+      "sha256": "9c8f61968223e962c5b3823cdb9206f5e9609f677b5ac6a1738890db873b361a",
       "urls": [
         "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.9.0/juguotv-3.9.0.apk",
         "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.9.0/juguotv-3.9.0.apk",
@@ -23,16 +23,16 @@
       "name": "juguotvpro-3.9.0.apk",
       "packageName": "com.juguo.tvpro",
       "versionName": "3.9.0",
-      "versionCode": 39001,
+      "versionCode": 39003,
       "minSdk": 21,
-      "size": 14694348,
-      "sha256": "6c70e6ae9321a0e85212485a683a89687468dd4c429577f8910188c5c95dc199",
+      "size": 14693687,
+      "sha256": "b927932420ad2d0e84cf2059518a985c1a474fb24c856ea781c8e288fa428674",
       "urls": [
         "https://gh-proxy.org/https://github.com/abai569/juguotv/releases/download/kotlin-v3.9.0/juguotvpro-3.9.0.apk",
         "https://gh.monlor.com/https://github.com/abai569/juguotv/releases/download/kotlin-v3.9.0/juguotvpro-3.9.0.apk",
         "https://github.com/abai569/juguotv/releases/download/kotlin-v3.9.0/juguotvpro-3.9.0.apk"
       ],
-      "notes": "本次升级内容：\nPro 版支持 Android 4.4，老电视、老盒子可直接安装。\nAndroid 6.0 及以上红果主链统一由 Rust 核心提供：取流、下集预热、搜索、详情、榜单、推荐、评论、账号记录与登录；旧设备继续保留兼容实现。\n手机端切集播放对齐电视端：预热下一集并保留上一帧，减少加载闪烁与短暂黑屏。\n修复电视端下一集预排队列，切集恢复流畅。\nAndroid 4.4 上热更引擎可能加载失败：红果自动走内置播放链不受影响，站点页可能不可用。"
+      "notes": "本次升级内容：\nPro 版支持 Android 4.4，老电视、老盒子可直接安装。\nAndroid 6.0 及以上红果主链统一由 Rust 核心提供：取流、下集预热、搜索、详情、榜单、推荐、评论、账号记录与登录；旧设备继续保留兼容实现。\n手机端切集播放对齐电视端：预热下一集并保留上一帧，减少加载闪烁与短暂黑屏。\n修复电视端下一集预排队列，切集恢复流畅。\n恢复官方合集口径的「其他季」与自动接下一季；播放器「其他季」改为专用选择弹窗。\nAndroid 4.4 上热更引擎可能加载失败：红果自动走内置播放链不受影响，站点页可能不可用。"
     }
   ]
 }
